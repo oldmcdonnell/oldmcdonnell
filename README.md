@@ -43,15 +43,6 @@ I tend to work on systems where the difficult part isn't just writing the featur
 
 ---
 
-### 🎙️ Yokeru — Voice AI Platform
-- Build and ship production AI voice agents for healthcare, telecare, and legal-intake clients in the US and UK
-- Designed a layered speech-to-text site-matching pipeline (corrections dictionary, rule-based matching, disambiguation groups, fuzzy matching) for a telehealth intake agent — raised pass rates from ~72% to 85%+ across 644 real test calls
-- Built outbound DTMF confirmation agents for UK council/NHS telecare services, plus out-of-hours and wellbeing check-in agents
-- Serverless backends on AWS Lambda, API Gateway, DynamoDB, and SES; workflow automation with n8n; telephony via Twilio/SIP
-- Fixed a duplicate-call bug from upstream retry behavior with an idempotent API relay
-
----
-
 ### 💊 Navitus Health Solutions — Pharmacy Audit Platform
 - Built a Spring Boot (Java 17) and Vue.js platform supporting large pharmacy-audit workflows, taking it from development through UAT to production
 - Diagnosed and fixed production gateway timeouts caused by unfiltered cache loading of 50k+ claims at startup
@@ -72,6 +63,15 @@ I tend to work on systems where the difficult part isn't just writing the featur
 - Helped migrate a Unity-based simulation interface to a modern React web application
 - Built workflows for scenario creation, simulation jobs, filtering, tagging, and map-based interaction
 - React, TypeScript, Mapbox, Docker, nginx, Kubernetes, and Azure
+
+---
+
+### 🎙️ Yokeru — Voice AI Platform
+- Build and ship production AI voice agents for healthcare, telecare, and legal-intake clients in the US and UK
+- Designed a layered speech-to-text site-matching pipeline (corrections dictionary, rule-based matching, disambiguation groups, fuzzy matching) for a telehealth intake agent — raised pass rates from ~72% to 85%+ across 644 real test calls
+- Built outbound DTMF confirmation agents for UK council/NHS telecare services, plus out-of-hours and wellbeing check-in agents
+- Serverless backends on AWS Lambda, API Gateway, DynamoDB, and SES; workflow automation with n8n; telephony via Twilio/SIP
+- Fixed a duplicate-call bug from upstream retry behavior with an idempotent API relay
 
 ---
 
