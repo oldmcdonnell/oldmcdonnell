@@ -93,16 +93,16 @@ I tend to work on systems where the difficult part isn't just writing the featur
 
 ## 🧰 Tech Stack
 
-**Languages:** Java, Python, TypeScript, JavaScript, C#, SQL
-**Backend:** Spring Boot, FastAPI, Django, Node.js, Fastify, .NET Web API
-**Frontend:** React, Next.js, Vue.js, Angular
-**Cloud:** AWS (ECS, Lambda, API Gateway, SES, Aurora), GCP (Vertex AI, Pub/Sub, Cloud Run), Azure
-**Data:** PostgreSQL, MySQL / Aurora, MSSQL, Redis, Firestore, DynamoDB, SQLite
-**Messaging:** Kafka, RabbitMQ, Google Pub/Sub, SQS
-**AI / Voice:** Retell, OpenAI GPT models, Vertex AI, ElevenLabs, Twilio, n8n
-**Infrastructure:** Docker, Kubernetes, Terraform, GitHub Actions, Azure DevOps
-**Security:** Apache Ranger, IAM, SSO, SAML, OAuth, FIDO2/WebAuthn
-**Observability:** CloudWatch, OpenTelemetry, Prometheus, Grafana, ELK / Kibana
+**Languages:** Java, Python, TypeScript, JavaScript, C#, SQL  
+**Backend:** Spring Boot, FastAPI, Django, Node.js, Fastify, .NET Web API  
+**Frontend:** React, Next.js, Vue.js, Angular  
+**Cloud:** AWS (ECS, Lambda, API Gateway, SES, Aurora), GCP (Vertex AI, Pub/Sub, Cloud Run), Azure  
+**Data:** PostgreSQL, MySQL / Aurora, MSSQL, Redis, Firestore, DynamoDB, SQLite  
+**Messaging:** Kafka, RabbitMQ, Google Pub/Sub, SQS  
+**AI / Voice:** Retell, OpenAI GPT models, Vertex AI, ElevenLabs, Twilio, n8n  
+**Infrastructure:** Docker, Kubernetes, Terraform, GitHub Actions, Azure DevOps  
+**Security:** Apache Ranger, IAM, SSO, SAML, OAuth, FIDO2/WebAuthn, Okta    
+**Observability:** CloudWatch, OpenTelemetry, Prometheus, Grafana, ELK / Kibana  
 
 ---
 
